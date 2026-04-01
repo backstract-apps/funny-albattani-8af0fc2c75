@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: funny-albattani-8af0fc2c75-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: funny-albattani-8af0fc2c75
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
